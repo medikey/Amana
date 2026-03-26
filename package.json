@@ -1,5 +1,8 @@
 {
   "devDependencies": {
     "@types/yamljs": "^0.2.34"
+  },
+  "dependencies": {
+    "react": "^19.2.4"
   }
 }
